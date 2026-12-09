@@ -1,0 +1,2 @@
+# Treinos do Kyvo (1 por linha): Nome|sequencia
+Nuvem: teste rapido|R:400m,WB:20 reps,R:400m
